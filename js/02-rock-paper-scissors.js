@@ -1,5 +1,5 @@
 function getUserChoice() {
-    let userInput = (prompt('Rock, paper, or scissors?')).toLowerCase();
+    let userInput = String((prompt('Rock, paper, or scissors?'))).toLowerCase();
     console.log('You chose: ' + userInput)
 
     while (userInput !== 'rock' && userInput !== 'paper' && userInput !== 'scissors') {

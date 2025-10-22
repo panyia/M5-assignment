@@ -37,7 +37,7 @@ let getOperation;
 do {
     getFirstNumber = Number(prompt('What is your first number?'));
     getSecondNumber = Number(prompt('What is your second number?'));
-    getOperation = prompt(`What operation would you like to perform? (add / subtract / multiply / divide)`).toLowerCase();
+    getOperation = String(prompt(`What operation would you like to perform? (add / subtract / multiply / divide)`)).toLowerCase();
 } while ((getOperation !== 'add' && 
     getOperation !== 'subtract' &&
     getOperation !== 'multiply' &&
